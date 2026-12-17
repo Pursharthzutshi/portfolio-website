@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { BrainCircuit, Layout, Database, Wrench, Terminal, Code2, Globe, Cpu, Layers, Server, Smartphone } from 'lucide-react';
 
 const Skills = () => {

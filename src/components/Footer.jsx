@@ -1,4 +1,3 @@
-import React from 'react';
 import { Mail, Phone, ArrowUp } from 'lucide-react';
 import { FaGithub, FaLinkedin } from 'react-icons/fa';
 

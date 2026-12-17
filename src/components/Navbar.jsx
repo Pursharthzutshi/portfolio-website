@@ -1,6 +1,5 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { Menu, X, Download } from 'lucide-react';
-import { FaGithub, FaLinkedin } from 'react-icons/fa';
 
 const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -18,7 +17,8 @@ const Navbar = () => {
     { name: 'About', href: '#about' },
     { name: 'Skills', href: '#skills' },
     { name: 'Experience', href: '#experience' },
-    { name: 'Projects', href: '#projects' }
+    { name: 'Projects', href: '#projects' },
+    { name: 'TapTapCreate', href: '#taptapcreate' }
   ];
 
   return (
@@ -44,7 +44,7 @@ const Navbar = () => {
               </li>
             ))}
             <li>
-              <a href="/Pursharth_Zutshi_FullStack_Resume.pdf" target="_blank" className="btn btn-outline" style={{ padding: '0.5rem 1rem', fontSize: '0.9rem' }}>
+              <a href="/Pursharth_Zutshi_FullStack_Resume.pdf" target="_blank" rel="noopener noreferrer" className="btn btn-outline" style={{ padding: '0.5rem 1rem', fontSize: '0.9rem' }}>
                 <Download size={16} /> Resume
               </a>
             </li>
@@ -52,7 +52,14 @@ const Navbar = () => {
         </div>
 
         {/* Mobile Toggle */}
-        <button className="mobile-toggle" style={{ background: 'transparent', border: 'none', color: 'white', cursor: 'pointer', display: 'block' }} onClick={() => setMobileMenuOpen(!mobileMenuOpen)}>
+        <button
+          type="button"
+          className="mobile-toggle"
+          aria-label={mobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+          aria-expanded={mobileMenuOpen}
+          style={{ background: 'transparent', border: 'none', color: 'white', cursor: 'pointer', display: 'block' }}
+          onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+        >
           {mobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
         </button>
       </div>
@@ -67,7 +74,7 @@ const Navbar = () => {
               </li>
             ))}
             <li>
-              <a href="/Pursharth_Zutshi_FullStack_Resume.pdf" target="_blank" className="btn btn-primary" style={{ width: '100%' }}>
+              <a href="/Pursharth_Zutshi_FullStack_Resume.pdf" target="_blank" rel="noopener noreferrer" className="btn btn-primary" style={{ width: '100%' }}>
                 <Download size={18} /> Download Resume
               </a>
             </li>

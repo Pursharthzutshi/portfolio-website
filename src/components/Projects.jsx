@@ -1,5 +1,4 @@
-import React from 'react';
-import { ExternalLink, LayoutDashboard, FileText, Users, Smartphone, ShoppingBag, ArrowUpRight } from 'lucide-react';
+import { LayoutDashboard, FileText, Users, ShoppingBag, ArrowUpRight } from 'lucide-react';
 
 const Projects = () => {
   const projects = [
@@ -28,14 +27,6 @@ const Projects = () => {
       bg: "linear-gradient(135deg, rgba(0, 240, 255, 0.1) 0%, rgba(0, 240, 255, 0.01) 100%)"
     },
     {
-      title: "TapTapCreate Apps",
-      description: "Created and deployed AI-powered mobile applications including AI Notes, Money Manager, and To-Do List on major app stores. Enabled RevenueCat for subscriptions.",
-      tech: ["React Native", "Express", "Gen AI", "Revenue Cat", "GCP"],
-      link: null,
-      icon: <Smartphone size={80} className="project-thumbnail-icon" color="#FF8A00" />,
-      bg: "linear-gradient(135deg, rgba(255, 138, 0, 0.1) 0%, rgba(255, 138, 0, 0.01) 100%)"
-    },
-    {
       title: "Food Ordering Website",
       description: "Built a full-stack food ordering platform supporting complete e-commerce flow. Configured Razorpay payment gateway with HMAC SHA-256 verification.",
       tech: ["ReactJS", "ExpressJS", "MySQL", "Razorpay"],
@@ -50,7 +41,7 @@ const Projects = () => {
       <div className="container">
         <h2 className="heading-lg" style={{ textAlign: 'center' }}>Featured <span className="text-gradient-alt">Projects</span></h2>
         
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '2.5rem', marginTop: '4rem' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 320px), 1fr))', gap: '2.5rem', marginTop: '4rem' }}>
           {projects.map((project, index) => (
             <div key={index} className="glass-card project-card">
               <div className="project-thumbnail" style={{ background: project.bg }}>
